@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beckmedialtd.shop/sitemap.xml
